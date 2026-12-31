@@ -22,6 +22,7 @@
 
 ## 🧠 Coding Profiles
 
+
 <p align="center">
   <a href="https://leetcode.com/u/aryan_ujjwal_0/">
     <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
@@ -32,7 +33,11 @@
   <a href="https://www.linkedin.com/in/aryan-ujjwal">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
   </a>
+  <a href="https://x.com/home">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
 </p>
+
 
 ---
 
