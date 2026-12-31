@@ -26,9 +26,6 @@
   <a href="https://leetcode.com/u/aryan_ujjwal_0/">
     <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
   </a>
-  <a href="https://neetcode.io/profile">
-    <img src="https://img.shields.io/badge/NeetCode-blue?style=for-the-badge"/>
-  </a>
   <a href="https://www.geeksforgeeks.org/user/aryanujjwal/">
     <img src="https://img.shields.io/badge/GeeksforGeeks-green?style=for-the-badge&logo=geeksforgeeks"/>
   </a>
@@ -71,7 +68,7 @@
   <a href="https://www.linkedin.com/in/aryan-ujjwal">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="mailto:23053267@kiit.ac.in">
+  <a href="mailto:rajaryanstd7079@gmail.com">
     <img src="https://img.shields.io/badge/Email-Send-red?style=for-the-badge&logo=gmail"/>
   </a>
 </p>
